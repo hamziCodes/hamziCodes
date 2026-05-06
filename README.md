@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Hamza 👋
 
-<!--
-**hamziCodes/hamziCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Computer Science Student | Data Science & Machine Learning  
+💻 Co-Founder @ Vertex Solutions  
+📍 Islamabad, Pakistan  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- Passionate about building data-driven and scalable solutions  
+- Strong foundation in Python, DSA, and Machine Learning  
+- Interested in solving real-world problems through technology  
+
+---
+
+## ⚙️ Tech Stack
+- Languages: Python, C++  
+- Data Science: Pandas, NumPy, Scikit-learn  
+- Web: HTML, CSS, JavaScript  
+- Tools: Git, GitHub, VS Code, MySQL  
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 Software Requirements Classification
+- NLP-based classification using TF-IDF + Logistic Regression  
+- Built with Streamlit for real-time predictions  
+
+### 🔹 Food Image Classification
+- CNN (ResNet50) with transfer learning  
+- Real-time predictions using Gradio/Streamlit  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: [(hamzis LinkedIn)](https://www.linkedin.com/in/hamzasultan-dev/)
+- Email: hamza05sultan@gmail.com
