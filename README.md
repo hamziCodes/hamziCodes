@@ -2,10 +2,14 @@
 
 Full-stack AI developer, founder, and CS student — I build real-time voice AI systems and ship client software end to end.
 
-🧠 **Co-Founder @ [CINQ](https://cinqstudios.com)** — digital design & custom software agency
-🎙️ **Solo Founder @ VERTEX/studio** — applied voice AI lab; building **wavia**, a real-time voice AI engine (full-duplex, interruptible, sub-second latency)
+🧠 **Founder @ [CINQ](https://cinqstudios.com)** — digital design & custom software agency
+
+🎙️ **Solo Founder @ [VERTEX/studio](https://vertexdevstudio.tech)** — applied voice AI lab; building **wavia**, a real-time voice AI engine (full-duplex, interruptible, sub-second latency)
+
 💻 **Full-Stack AI Developer Intern @ Finova Solutions** (NIC Islamabad)
+
 🎓 CS @ Bahria University, Islamabad — Data Science & ML
+
 📍 Islamabad, Pakistan
 
 ---
