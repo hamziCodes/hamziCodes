@@ -3,7 +3,6 @@
 Full-stack AI developer, founder, and CS student — I build real-time voice AI systems and ship client software end to end.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hamzasultan--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzasultan-dev/)
-[![Instagram](https://img.shields.io/badge/Instagram-@hamzicodes.dev-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/hamzicodes.dev/)
 [![CINQ Studios](https://img.shields.io/badge/CINQ%20Studios-cinqstudios.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://cinqstudios.com)
 [![Wavia](https://img.shields.io/badge/Wavia-Voice%20AI-B45309?style=flat-square&logo=googleassistant&logoColor=white)](https://wavia.vertexdevstudio.tech)
 
@@ -90,7 +89,6 @@ Local-first memory bank & project lifecycle engine for AI coding agents. Go CLI 
 ## 📫 Connect
 
 - 🔗 LinkedIn: [hamzasultan-dev](https://www.linkedin.com/in/hamzasultan-dev/)
-- 📸 Instagram: [@hamzicodes.dev](https://www.instagram.com/hamzicodes.dev/)
 - ✉️ Email: hamza05sultan@gmail.com
 - 🌐 CINQ Studios: [cinqstudios.com](https://cinqstudios.com)
 - 🎙️ Wavia: [wavia.vertexdevstudio.tech](https://wavia.vertexdevstudio.tech)
