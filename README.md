@@ -1,100 +1,106 @@
-# Hi, I'm Hamza 👋
+<a href="https://hamzicodes.me"><img src="assets/header.webp" width="100%" alt="Syed M. Hamza Sultan (Hamzi): voice AI developer, CEO of CiNQ Studios, founder of Wavia, Islamabad"></a>
 
-Full-stack AI developer, founder, and CS student — I build real-time voice AI systems and ship client software end to end.
+<p align="center">
+<a href="https://hamzicodes.me"><img src="https://img.shields.io/badge/hamzicodes.me-2b5cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="hamzicodes.me"></a>
+<a href="https://cinqstudios.com"><img src="https://img.shields.io/badge/CiNQ%20Studios-132042?style=for-the-badge" alt="CiNQ Studios"></a>
+<a href="https://www.linkedin.com/in/hamzasultan-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:contact@hamzicodes.me"><img src="https://img.shields.io/badge/Email-b83a2a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hamzicodes.me-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://hamzicodes.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hamzasultan--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzasultan-dev/)
-[![CINQ Studios](https://img.shields.io/badge/CINQ%20Studios-cinqstudios.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://cinqstudios.com)
-[![Wavia](https://img.shields.io/badge/Wavia-Voice%20AI-B45309?style=flat-square&logo=googleassistant&logoColor=white)](https://wavia.vertexdevstudio.tech)
+## Hi, I'm Hamzi
 
-🧠 **CEO @ [CINQ Studios](https://cinqstudios.com)** — digital design & custom software agency (co-founded, 5 partners). All client design & software work lives here.
+I'm a final-year BSCS student (Data Science & ML) at Bahria University in Islamabad, and CEO of [CiNQ Studios](https://cinqstudios.com), one of five equal co-founders. I work on voice AI, NLP and full-stack products.
 
-🎙️ **Founder @ [Wavia](https://wavia.vertexdevstudio.tech)** — real-time voice AI engine (full-duplex, interruptible, <283ms latency)
+My workflow is deliberate: **research → strategy → AI-assisted build → test → ship.** I use AI tools heavily and I check what they produce.
 
-↪️ *My AI voice work started under **VERTEX/studio** — it now lives entirely as Wavia. Design & client software stay with CINQ Studios, so the two never overlap.*
+- **Building:** [Wavia](https://wavia.hamzicodes.me), a real-time voice AI engine, and [Awaaz Khata](https://awaazkhata.hamzicodes.me), my final year project
+- **Running:** CiNQ Studios: product, outreach, demos and onboarding
+- **Consulting:** Fellow Consultant at Dev Solve, Bahria's student consultation firm
+- **Before:** Full Stack AI Developer intern at Finova Solutions (National Incubation Center), summer 2026
 
-💻 **Full-Stack AI Developer Intern @ Finova Solutions** (NIC Islamabad) — 2026, completed
+<img src="assets/sec-projects.webp" width="100%" alt="My own projects">
 
-🎓 Final-year CS @ Bahria University, Islamabad — Data Science & ML
+<a href="https://wavia.hamzicodes.me"><img src="assets/wavia.webp" width="100%" alt="Wavia: real-time voice AI agents that answer calls in English, Urdu, Arabic and Malay"></a>
 
-📍 Islamabad, Pakistan
+<p align="center">
+  <a href="https://awaazkhata.hamzicodes.me"><img src="assets/awaaz.webp" width="49%" alt="Awaaz Khata: voice and bill-photo ledger for kiryana shops, final year project with Sameer Hassan, in development"></a>
+  <a href="https://suno.wavia.hamzicodes.me"><img src="assets/suno.webp" width="49%" alt="SUNO: voice typing for Urdu and code-switched speech, a Wavia project, in development"></a>
+</p>
+<p align="center">
+  <a href="https://phaselock.hamzicodes.me"><img src="assets/phaselock.webp" width="49%" alt="PhaseLock: phase-gated planning for AI coding agents"></a>
+  <a href="https://ctxbank.hamzicodes.me"><img src="assets/ctxbank.webp" width="49%" alt="CTXbank: local-first memory bank CLI for AI coding agents, written in Go"></a>
+</p>
+
+<p align="center">Source: <a href="https://github.com/hamziCodes/PhaseLock">PhaseLock</a> · <a href="https://github.com/hamziCodes/CTXbank">CTXbank</a></p>
+
+<img src="assets/sec-cinq.webp" width="100%" alt="CiNQ products I built">
+
+<p align="center">
+  <a href="https://inbox.cinqstudios.com"><img src="assets/inbox.webp" width="49%" alt="CiNQ Inbox: WhatsApp and Instagram replies from the shop's own catalog"></a>
+  <a href="https://phonekhata.cinqstudios.com"><img src="assets/phonekhata.webp" width="49%" alt="CiNQ PhoneKhata: counter POS for mobile phone shops"></a>
+</p>
+<p align="center">
+  <a href="https://tapvee.cinqstudios.com"><img src="assets/tapvee.webp" width="49%" alt="CiNQ Tapvee: NFC and QR table hub for cafes"></a>
+  <a href="https://rms.cinqstudios.com"><img src="assets/rms.webp" width="49%" alt="CiNQ RestaurantOS: restaurant POS and customer app, built with a partner"></a>
+</p>
+
+<p align="center">Demos: <a href="https://inbox.cinqstudios.com/demo/">Inbox</a> · <a href="https://phonekhata.cinqstudios.com/demo/">PhoneKhata</a> · <a href="https://tapvee.cinqstudios.com/demo/">Tapvee</a></p>
+
+<img src="assets/sec-uni.webp" width="100%" alt="Best of university">
+
+<p align="center">
+  <a href="https://github.com/hamziCodes/IDS_PROJECT-SRS_CLASSIFICATION"><img src="assets/uni-ids.webp" width="49%" alt="Requirements classifier: TF-IDF and Logistic Regression with FastAPI and Flutter, team of two"></a>
+  <a href="https://github.com/hamziCodes/Huffman-Compression-QT_Project"><img src="assets/uni-zipify.webp" width="49%" alt="ZIPIFY: Huffman-coding compression app in C++ and Qt, team of three"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/hamziCodes/Plate-Fork-QT_Project"><img src="assets/uni-plate.webp" width="49%" alt="Plate and Fork: recipe and stock manager in C++ and Qt, team of two"></a>
+  <a href="https://github.com/hamziCodes/Flappy-Bird-SFML_Project"><img src="assets/uni-flappy.webp" width="49%" alt="Flappy Bird clone in C++ and SFML, team of three"></a>
+</p>
+
+<img src="assets/sec-stack.webp" width="100%" alt="The stack">
+
+**Languages**
+
+<p>
+<img src="https://img.shields.io/badge/Python-132042?style=for-the-badge&logo=python&logoColor=ffc531" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-132042?style=for-the-badge&logo=typescript&logoColor=ffc531" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-132042?style=for-the-badge&logo=javascript&logoColor=ffc531" alt="JavaScript">
+<img src="https://img.shields.io/badge/Go-132042?style=for-the-badge&logo=go&logoColor=ffc531" alt="Go">
+<img src="https://img.shields.io/badge/C%2B%2B-132042?style=for-the-badge&logo=cplusplus&logoColor=ffc531" alt="C++">
+<img src="https://img.shields.io/badge/Java-132042?style=for-the-badge&logo=openjdk&logoColor=ffc531" alt="Java">
+<img src="https://img.shields.io/badge/SQL-132042?style=for-the-badge&logo=postgresql&logoColor=ffc531" alt="SQL">
+<img src="https://img.shields.io/badge/Dart-132042?style=for-the-badge&logo=dart&logoColor=ffc531" alt="Dart">
+</p>
+
+**AI and voice**
+
+<p>
+<img src="https://img.shields.io/badge/LLMs-132042?style=for-the-badge" alt="LLMs">
+<img src="https://img.shields.io/badge/RAG-132042?style=for-the-badge" alt="RAG">
+<img src="https://img.shields.io/badge/NLP-132042?style=for-the-badge" alt="NLP">
+<img src="https://img.shields.io/badge/VAD-132042?style=for-the-badge" alt="VAD">
+<img src="https://img.shields.io/badge/Streaming%20STT-132042?style=for-the-badge" alt="Streaming STT">
+<img src="https://img.shields.io/badge/Neural%20TTS-132042?style=for-the-badge" alt="Neural TTS">
+<img src="https://img.shields.io/badge/WebSockets-132042?style=for-the-badge" alt="WebSockets">
+<img src="https://img.shields.io/badge/Prompt%20engineering-132042?style=for-the-badge" alt="Prompt engineering">
+</p>
+
+**Build and ship**
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-132042?style=for-the-badge&logo=fastapi&logoColor=ffc531" alt="FastAPI">
+<img src="https://img.shields.io/badge/Node.js-132042?style=for-the-badge&logo=nodedotjs&logoColor=ffc531" alt="Node.js">
+<img src="https://img.shields.io/badge/Flutter-132042?style=for-the-badge&logo=flutter&logoColor=ffc531" alt="Flutter">
+<img src="https://img.shields.io/badge/React-132042?style=for-the-badge&logo=react&logoColor=ffc531" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-132042?style=for-the-badge&logo=tailwindcss&logoColor=ffc531" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/PostgreSQL-132042?style=for-the-badge&logo=postgresql&logoColor=ffc531" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Supabase-132042?style=for-the-badge&logo=supabase&logoColor=ffc531" alt="Supabase">
+<img src="https://img.shields.io/badge/Firebase-132042?style=for-the-badge&logo=firebase&logoColor=ffc531" alt="Firebase">
+<img src="https://img.shields.io/badge/Docker-132042?style=for-the-badge&logo=docker&logoColor=ffc531" alt="Docker">
+<img src="https://img.shields.io/badge/Vercel-132042?style=for-the-badge&logo=vercel&logoColor=ffc531" alt="Vercel">
+<img src="https://img.shields.io/badge/n8n-132042?style=for-the-badge&logo=n8n&logoColor=ffc531" alt="n8n">
+</p>
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages:** Python, JavaScript, TypeScript, Go, C++, SQL, Java
-**Backend:** FastAPI, Node.js, WebSockets (streaming pipelines)
-**Frontend:** React, Tailwind CSS
-**Mobile:** Flutter (shipped to the iOS App Store)
-**Voice AI:** VAD, streaming ASR/TTS, real-time duplex audio pipelines
-**Applied ML:** NLP, RAG, intent & requirements classification, transfer-learning CNNs
-**Tools:** Git/GitHub, Cursor, Figma, Vercel, n8n, PlantUML, MySQL
-
----
-
-## 🚀 What I'm Building
-
-- **Awaaz Khata** — my Final Year Project (with Sameer Hassan): a voice + document ledger for kiryana micro-retailers in Pakistan. Code-switched Urdu / English / Roman Urdu speech and photographed bills become verified, auditable entries — offline-first, zero typing by default. Industrial partner: Maalik Creative Engineers.
-- **Wavia** — proprietary real-time voice AI engine: VAD → streaming STT → LLM → neural TTS, <283ms interruptible full-duplex conversation in English, Urdu, Arabic & Malay. Telephony voice agents for inbound/outbound calls, appointment booking, CRM sync, plus a no-code Agent Studio and SDK.
-- **Spice Hut Ecosystem** (at CINQ Studios) — end-to-end restaurant platform for a ~10-branch Canadian chain: mobile app, customer website, and integrated POS.
-
----
-
-## 📌 Featured Projects
-
-### 🎙️ [Wavia — Real-time Voice AI Engine](https://wavia.vertexdevstudio.tech)
-<283ms full-duplex voice conversations with interruption handling. English, Urdu, Arabic & Malay — telephony-ready, privacy-first.
-
-### 📒 Awaaz Khata — Voice-Activated Retail Ledger
-FYP: offline-first voice + document ledger for Pakistani micro-retailers — speech and photographed bills in, verified entries out. *(repo on request)*
-
-### 🍽️ Spice Hut Ecosystem
-Full-stack restaurant platform (Flutter app, web, POS integration) for a ~10-branch Canadian restaurant chain, built at CINQ Studios. *(private client work)*
-
-### 🧠 [IDS — Requirements Cleaning & Classification](https://github.com/hamziCodes/IDS_PROJECT-SRS_CLASSIFICATION)
-Academic project: text cleaning and NLP classification of software requirements (TF-IDF + Logistic Regression), FastAPI backend, Flutter client shipped to the iOS App Store.
-
-### 🗂️ [CTXbank — Memory Bank & Lifecycle Engine](https://github.com/hamziCodes/CTXbank)
-Local-first memory bank & project lifecycle engine for AI coding agents. Go CLI (`ctx`).
-
----
-
-## 🎓 Academic Projects
-
-<details>
-<summary><b>Semester & coursework projects</b> — click to expand</summary>
-
-<br>
-
-- 🍕 **Food Image Classification** — CNN (ResNet50) with transfer learning, real-time predictions via Gradio/Streamlit.
-- ⚙️ **Compiler Construction** — lexical analysis, syntax parsing, AST generation and backend fundamentals (C++).
-- 🖱️ **HCI Analysis System** — usability evaluation and interaction-pattern analysis of web interfaces.
-- 🐦 **Flappy Bird Clone** — OOP game loop, collision detection and persistent scores (C++ / SFML).
-- 🍽️ **Plate & Fork** — desktop recipe & inventory manager (C++ / Qt).
-- 🗜️ **ZIPIFY** — Huffman-coding compression/decompression app with tree visualisation (C++ / Qt).
-
-</details>
-
----
-
-## 🏆 Highlights
-
-- **Fellow Consultant @ Dev Solve, Bahria University** — consultant at the university's student consultation firm; I run the CS wing's client work end to end (since Sept 2026)
-- **Alibaba Cloud AI Hackathon** — qualified & leading a student team (2026)
-- **Team Worth A While** — community collective; co-organized a fundraiser + art workshop for the Fida Bashir Trust (Jul 2026)
-- **ELEVATE 2026**, Islamabad
-
----
-
-## 📫 Connect
-
-- 🌐 Portfolio: [hamzicodes.me](https://hamzicodes.me)
-- 🔗 LinkedIn: [hamzasultan-dev](https://www.linkedin.com/in/hamzasultan-dev/)
-- ✉️ Email: hamza05sultan@gmail.com
-- 🌐 CINQ Studios: [cinqstudios.com](https://cinqstudios.com)
-- 🎙️ Wavia: [wavia.vertexdevstudio.tech](https://wavia.vertexdevstudio.tech)
-
----
-
-*Currently deep in voice AI systems, client delivery at CINQ, and my final-year project. Open to conversations about real-time audio, applied ML, and building things people actually use.*
+<p align="center">Say hello: <a href="mailto:contact@hamzicodes.me">contact@hamzicodes.me</a></p>
