@@ -1,10 +1,17 @@
-# Syed M. Hamza Sultan (Hamzi)
+<a href="https://hamzicodes.me"><img src="assets/header.webp" width="100%" alt="Syed M. Hamza Sultan, voice AI developer, CEO of CiNQ Studios, founder of Wavia"></a>
+
+<p align="center">
+<a href="https://hamzicodes.me"><img src="https://img.shields.io/badge/Portfolio-2b5cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/hamzasultan-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:contact@hamzicodes.me"><img src="https://img.shields.io/badge/Email-b83a2a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+<a href="https://cinqstudios.com"><img src="https://img.shields.io/badge/CiNQ%20Studios-132042?style=for-the-badge" alt="CiNQ Studios"></a>
+</p>
 
 **Voice AI and full-stack developer · CEO, [CiNQ Studios](https://cinqstudios.com) · Founder, [Wavia](https://wavia.hamzicodes.me)**
 
 I take a business problem and ship the working product: real-time voice agents, LLM features, and the web and mobile apps around them.
 
-[Portfolio](https://hamzicodes.me) · [LinkedIn](https://www.linkedin.com/in/hamzasultan-dev/) · [contact@hamzicodes.me](mailto:contact@hamzicodes.me) · Islamabad, Pakistan
+Based in Islamabad, Pakistan.
 
 **Open to contract work and collaborations.**
 
@@ -35,13 +42,26 @@ I take a business problem and ship the working product: real-time voice agents, 
 
 ## Tech stack
 
-| Area | Tools |
-|---|---|
-| Languages | Python, TypeScript, JavaScript, Go, C++, Java, SQL, Dart |
-| AI and voice | LLMs, RAG, NLP, VAD, streaming STT and TTS, WebSockets |
-| Backend and data | FastAPI, Node.js, PostgreSQL, Supabase, Firebase |
-| Web and mobile | React, Tailwind CSS, Flutter |
-| Delivery | Docker, Vercel, n8n |
+<p>
+<img src="https://img.shields.io/badge/Python-132042?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-132042?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-132042?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Go-132042?style=for-the-badge&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/C%2B%2B-132042?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Dart-132042?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+<img src="https://img.shields.io/badge/FastAPI-132042?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Node.js-132042?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/React-132042?style=for-the-badge&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Flutter-132042?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/PostgreSQL-132042?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Supabase-132042?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+<img src="https://img.shields.io/badge/Firebase-132042?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase">
+<img src="https://img.shields.io/badge/Docker-132042?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Vercel-132042?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/n8n-132042?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+</p>
+
+**AI and voice:** LLMs, RAG, NLP, VAD, streaming STT and TTS, WebSockets. **Also:** Java, SQL, Tailwind CSS.
 
 ## Experience and education
 
